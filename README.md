@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Plasma Contracts — Separate Set
 
 A complete, separate set of **15 original Xgo plasma-style smart contracts**, kept apart from the first set (21–25 in `~/workspace/smart-contracts-for-sale/contracts/`).
@@ -49,3 +51,7 @@ All Solidity `^0.8.20`. Compile with solc 0.8.26 (see INDEX.md for results).
 - Educational sample contracts only — not audited, not a production plasma chain.
 - Nothing here is deployed, and nothing here moves real funds.
 - Use on a testnet first, get an independent audit before any real use.
+
+## Contribute
+
+Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.

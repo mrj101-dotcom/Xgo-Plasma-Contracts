@@ -1,3 +1,5 @@
+// Copyright © 2026 Joel Garland / Xgo — All Rights Reserved.
+// Do not copy, redistribute or use commercially without permission.
 // SPDX-License-Identifier: MIT
 // XgoPlasmaMassExit — mass exit: many users exit together in one round.
 // Original Xgo code. UNAUDITED / EDUCATIONAL ONLY.

@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Plasma Contracts — Separate Set — Index
 
 Created 14 Dec 2026, separate from the first plasma set (21–25 in `~/workspace/smart-contracts-for-sale/contracts/`). Original Xgo code, Solidity ^0.8.20, unaudited / educational only, no deployment. Full suite completed 14 Dec 2026: 15 contracts, 1,678 lines total. Completion pass (14 Dec 2026) wired the cross-contract flows — see COMPILE-REPORT.md. Whole 20-contract plasma set (15 here + 21–25): 2,326 lines, 20/20 compile clean with solc 0.8.26, 0 warnings.
